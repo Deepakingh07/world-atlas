@@ -1,0 +1,17 @@
+[
+  {
+    "icon": "MdPlace",
+    "title": "Find us",
+    "details": "India, Delhi"
+  },
+  {
+    "icon": "IoCallSharp",
+    "title": "Call us",
+    "details": "7303621237"
+  },
+  {
+    "icon": "TbMailPlus",
+    "title": "Mail us",
+    "details": "rwtsinghd@gmail.com"
+  }
+]
